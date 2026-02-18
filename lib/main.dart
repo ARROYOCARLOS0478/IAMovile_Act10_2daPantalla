@@ -279,7 +279,7 @@ class _LittleCaesarsScreenState extends State<LittleCaesarsScreen> {
         borderRadius: BorderRadius.circular(12),
         boxShadow: [
           BoxShadow(
-            color: Colors.grey.withOpacity(0.2),
+            color: Colors.grey,
             spreadRadius: 1,
             blurRadius: 5,
             offset: const Offset(0, 3),
@@ -358,7 +358,7 @@ class _LittleCaesarsScreenState extends State<LittleCaesarsScreen> {
         color: Colors.white,
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.1),
+            color: Colors.black,
             blurRadius: 10,
             offset: const Offset(0, -5),
           ),
